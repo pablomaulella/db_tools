@@ -1,3 +1,16 @@
+# Resultados de consultas (pueden tener datos de clientes)
 output/
+
+# Credenciales: cada persona tiene su propio archivo
 connections.json
+
+# Python
 __pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor / SO
+.vscode/settings.json
+Thumbs.db
+.DS_Store
