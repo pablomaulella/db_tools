@@ -4,7 +4,7 @@ SELECT * FROM (
 SELECT hou.name                         AS unidad_operativa,
        rct.customer_trx_id,
        rct.trx_number                   AS nro_factura,
-       rct.trx_date                     AS fecha_factura,
+       TO_CHAR(rct.creation_date, 'DD/MM/YYYY HH24:MI:SS') AS fecha_factura,
        rctt.name                        AS tipo_transaccion,
        rctt.type                        AS clase,            -- INV / CM / DM
        hca.account_number               AS nro_cuenta_cliente,
